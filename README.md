@@ -11,11 +11,24 @@
 
 Developed a premium website for Truloger, a platform offering Astrology, Tarot and Vastu consultation services.
 
-<p align="center">
-  <a href="https://gregarious-tanuki-a3c6f3.netlify.app" target="_blank">
-    <img src="./assets/truloger-homepage.png" alt="Truloger Official Website Homepage" width="100%">
+<div align="center">
+
+  <a href="https://gregarious-tanuki-a3c6f3.netlify.app/" target="_blank">
+    <img
+      src="https://github.com/Swami-24/Swami-24/raw/main/assets/truloger-homepage.png"
+      alt="Truloger Official Website Homepage"
+      width="100%"
+    />
   </a>
-</p>
+
+  <h3>✦ TRULOGER ✦</h3>
+  <p><b>Successfully Delivered | Happy Client Project ❤️</b></p>
+
+  <a href="https://gregarious-tanuki-a3c6f3.netlify.app/">
+    <img src="https://img.shields.io/badge/VISIT_LIVE_WEBSITE-E6BD45?style=for-the-badge&logo=googlechrome&logoColor=black" />
+  </a>
+
+</div>
 
 **Key Highlights:**
 - Premium Black & Gold UI design.
