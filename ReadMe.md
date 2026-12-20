@@ -1,24 +1,225 @@
-# 💫 About Me:
-<br>I'm Umesh Ahire, a B.E. Artificial Intelligence & Data Science student passionate about building AI-powered applications, machine learning solutions, and intelligent software systems.<br><br>**I'm currently working on:** KnowFlow AI – an AI-powered Knowledge & Agent Platform, and improving my PharmaMind AI project.<br><br>**I'm looking to collaborate on:** AI/ML projects, Generative AI applications, Agentic AI systems, RAG-based applications, and real-world software solutions.<br><br>**I'm looking for help with:** Building scalable AI applications, advanced RAG architectures, LLM optimization, and production-level AI deployment.<br><br>**I'm currently learning:** Advanced Machine Learning, Deep Learning, Generative AI, Large Language Models (LLMs), LangGraph, RAG, and AI Agents.<br><br>**Ask me about:** Python, Machine Learning, Data Analytics, Generative AI, LangChain, LangGraph, RAG, and AI-powered applications.<br><br>**Fun fact:** I love turning real-world problems into intelligent solutions using AI and technology!
-
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/umesh-ahire-a0b356364/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ahireumesh073@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![TravisCI](https://img.shields.io/badge/travis%20ci-%232B2F33.svg?style=for-the-badge&logo=travis&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black) ![OpenAPI Specification](https://img.shields.io/badge/openapiinitiative-%23000000.svg?style=for-the-badge&logo=openapiinitiative&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Swami-24&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Swami-24&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Swami-24&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Swami-24&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Swami-24&limit=5&theme=dark&combine_all_yearly_contributions=true)
+&#x20;\<div align="center">
+&#x20; \<h1>👋 Hi, I'm Umesh Ahire\</h1>
+&#x20; \<h3>AI Developer | Machine Learning Engineer | Generative AI Enthusiast\</h3>
+&#x20; \<p>\<b>Building Intelligent Solutions with AI & Technology\</b>\</p>
+\</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Swami-24&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💫 About Me
+
+I'm Umesh Ahire, a B.E. Artificial Intelligence & Data Science student passionate about building AI-powered applications, machine learning solutions, and intelligent software systems.
+
+- 🔭 **Currently Working On:** KnowFlow AI – an AI-powered Knowledge & Agent Platform.
+- 💊 **Improving:** PharmaMind AI – an intelligent pharmaceutical management and analytics platform.
+- 🤝 **Looking to Collaborate On:** AI/ML, Generative AI, Agentic AI, and RAG-based projects.
+- 🌱 **Currently Learning:** Deep Learning, LLMs, LangGraph, RAG architectures, and AI Agents.
+- 💬 **Ask Me About:** Python, Machine Learning, Data Analytics, LangChain, LangGraph, and Generative AI.
+- 🎯 **Career Goal:** Building practical and scalable AI-powered solutions.
+- ⚡ **Fun Fact:** I love turning real-world problems into intelligent solutions using AI.
+
+---
+
+## 🚀 Featured Projects
+
+### 💊 1. PharmaMind AI
+
+AI-powered pharmaceutical management and demand forecasting platform.
+
+- Pharmaceutical inventory and sales management.
+- Demand forecasting and analytics.
+- Expiry and stock monitoring workflows.
+- Backend APIs and database integration.
+
+**Tech:** Python, FastAPI, PostgreSQL, Supabase, Next.js.
+
+[View Repository](https://github.com/Swami-24/pharmamind-ai)
+
+### 🤖 2. AI Agent Chatbot
+
+An Agentic AI chatbot built using LangChain and LangGraph.
+
+- Tool calling and agent workflows.
+- Web search integration.
+- Mathematical tools.
+- Interactive Streamlit interface.
+
+**Tech:** Python, LangChain, LangGraph, Groq, Streamlit.
+
+[View Repository](https://github.com/Swami-24/ai-agent-chatbot)
+
+### 🔬 3. CrewAI Research Studio
+
+A multi-agent AI research and content generation application.
+
+- Research Analyst agent.
+- Content Writer agent.
+- Web research integration.
+- Markdown report generation.
+
+**Tech:** Python, CrewAI, Gemini, Streamlit.
+
+[View Repository](https://github.com/Swami-24/crewai-ai-research-studio)
+
+### 📢 4. AI Marketing Strategy Studio
+
+An AI-powered marketing strategy and content generation application.
+
+- Marketing strategy generation.
+- Campaign planning and budgeting.
+- Social media content generation.
+- Marketing report export.
+
+**Tech:** Python, Gemini API, Streamlit.
+
+[View Repository](https://github.com/Swami-24/ai-marketing-strategy-studio)
+
+### 💊 5. Pharma Demand Forecasting AI
+
+A machine learning application for medicine demand prediction.
+
+- Medicine-wise demand prediction.
+- Data preprocessing and model training.
+- Interactive prediction interface.
+
+**Tech:** Python, Pandas, Scikit-learn, Streamlit.
+
+[View Repository](https://github.com/Swami-24/Pharma-Demand-Forecasting-AI)
+
+### 🏏 6. IPL Data Analysis Dashboard
+
+An IPL cricket data analytics project covering historical seasons.
+
+- Team and player performance analysis.
+- Orange Cap and Purple Cap analysis.
+- Season-wise insights and visualizations.
+
+**Tech:** Python, Pandas, NumPy, Power BI, Excel.
+
+[View Repository](https://github.com/Swami-24/ipl-data-analysis-dashboard)
+
+---
+
+## 💼 Successful Client Project
+
+\<div align="center">
+&#x20; \<table bgcolor="#101010" width="100%">
+&#x20;   \<tr>
+&#x20;     \<td align="center">
+&#x20;       \<h2>\<font color="#E6BD45">✦ TRULOGER ✦\</font>\</h2>
+&#x20;       \<h3>\<font color="#FFFFFF">Website Development & Client Delivery\</font>\</h3>
+&#x20;       \<p>\<font color="#D6D6D6">A premium website for Astrology, Tarot & Vastu consultation services.\</font>\</p>
+&#x20;       \<a href="[https://gregarious-tanuki-a3c6f3.netlify.app](https://gregarious-tanuki-a3c6f3.netlify.app)">
+&#x20;         \<img src="./assets/truloger-homepage.png" alt="Truloger Website Homepage" width="100%">
+&#x20;       \</a>
+&#x20;       \<br>\<br>
+&#x20;       \<p>\<font color="#E6BD45">\<b>SUCCESSFULLY DELIVERED · HAPPY CLIENT PROJECT\</b>\</font>\</p>
+&#x20;       \<a href="[https://gregarious-tanuki-a3c6f3.netlify.app](https://gregarious-tanuki-a3c6f3.netlify.app)">
+&#x20;         \<img src="[https://img.shields.io/badge/VISIT_LIVE_WEBSITE-E6BD45?style=for-the-badge&logo=googlechrome&logoColor=black](https://img.shields.io/badge/VISIT_LIVE_WEBSITE-E6BD45?style=for-the-badge\&logo=googlechrome\&logoColor=black)" alt="Visit Live Website">
+&#x20;       \</a>
+&#x20;     \</td>
+&#x20;   \</tr>
+&#x20; \</table>
+\</div>
+
+**Project Highlights:**
+
+- Premium Black & Gold website design.
+- Responsive user interface.
+- Astrology, Tarot & Vastu service presentation.
+- Razorpay payment integration.
+- Promotional coupon functionality.
+- Client-requested updates and improvements.
+
+**Project Status:** Successfully Delivered
+**Client Feedback:** Happy Client Project
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)">
+&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)">
+\</p>
+
+### AI, Machine Learning & Data Science
+
+\<p>   \<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)">   \<img src="[https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white](https://img.shields.io/badge/Keras-D00000?style=for-the-badge\&logo=keras\&logoColor=white)">   \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)">   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)">   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)">   \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)">   \<img src="[https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge\&logo=plotly\&logoColor=white)"> \</p>
+
+### Generative AI & Agentic AI
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)">
+&#x20; \<img src="[https://img.shields.io/badge/LangGraph-222222?style=for-the-badge](https://img.shields.io/badge/LangGraph-222222?style=for-the-badge)">
+&#x20; \<img src="[https://img.shields.io/badge/Groq-F55036?style=for-the-badge](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)">
+&#x20; \<img src="[https://img.shields.io/badge/CrewAI-202020?style=for-the-badge](https://img.shields.io/badge/CrewAI-202020?style=for-the-badge)">
+&#x20; \<img src="[https://img.shields.io/badge/RAG-6C63FF?style=for-the-badge](https://img.shields.io/badge/RAG-6C63FF?style=for-the-badge)">
+\</p>
+
+### Web Development
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=nextdotjs\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)">
+&#x20; \<img src="[https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge\&logo=tailwind-css\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)">
+\</p>
+
+### Database & Deployment
+
+\<p>   \<img src="[https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)">   \<img src="[https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge\&logo=supabase\&logoColor=white)">   \<img src="[https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge\&logo=netlify\&logoColor=white)">   \<img src="[https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge\&logo=render\&logoColor=black)"> \</p>
+
+### Developer Tools & Analytics
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)">
+&#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)">
+\</p>
+
+---
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Swami-24&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Swami-24\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Swami-24&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Swami-24\&theme=tokyonight\&hide_border=true)" height="165">
+&#x20; \<br>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Swami-24&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Swami-24\&layout=compact\&theme=tokyonight\&hide_border=true)">
+\</div>
+
+## 🏆 GitHub Trophies
+
+\<div align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=Swami-24&theme=tokyonight&no-frame=true&margin-w=5](https://github-profile-trophy.vercel.app/?username=Swami-24\&theme=tokyonight\&no-frame=true\&margin-w=5)">
+\</div>
+
+---
+
+## 🌐 Connect With Me
+
+\<div align="center">
+&#x20; \<a href="[https://github.com/Swami-24](https://github.com/Swami-24)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)">
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/umesh-ahire-a0b356364/](https://www.linkedin.com/in/umesh-ahire-a0b356364/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)">
+&#x20; \</a>
+&#x20; \<a href="mailto\:ahireumesh073\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)">
+&#x20; \</a>
+\</div>
+
+\<div align="center">
+&#x20; \<br>
+&#x20; \<b>⭐ Building Intelligent Solutions, One Project at a Time.\</b>
+\</div>
