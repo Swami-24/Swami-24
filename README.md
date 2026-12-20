@@ -3,43 +3,33 @@
 
 ---
 
+---
+
 # 💼 Successful Client Project – Truloger
 
 ### 🌟 Truloger | Website Development
 
-**A Successfully Delivered Happy Client Project**
+**Successfully Delivered – Happy Client Project ❤️**
 
-Developed a premium website for Truloger, a platform offering Astrology, Tarot and Vastu consultation services.
+Developed a premium website for Truloger, offering Astrology, Tarot and Vastu consultation services.
 
-<div align="center">
+\<div align="center">   \<a href="[https://gregarious-tanuki-a3c6f3.netlify.app/](https://gregarious-tanuki-a3c6f3.netlify.app/)" target="\_blank">     \<img src="[https://github.com/Swami-24/Swami-24/raw/main/assets/truloger-homepage.png](https://github.com/Swami-24/Swami-24/raw/main/assets/truloger-homepage.png)" width="100%" alt="Truloger Website Screenshot">   \</a>   \<br>   \<a href="[https://gregarious-tanuki-a3c6f3.netlify.app/](https://gregarious-tanuki-a3c6f3.netlify.app/)">     \<img src="[https://img.shields.io/badge/VISIT_LIVE_WEBSITE-TRULOGER-C9A227?style=for-the-badge](https://img.shields.io/badge/VISIT_LIVE_WEBSITE-TRULOGER-C9A227?style=for-the-badge)" alt="Visit Live Website">   \</a> \</div>
 
-  <a href="https://gregarious-tanuki-a3c6f3.netlify.app/" target="_blank">
-    <img
-      src="https://github.com/Swami-24/Swami-24/raw/main/assets/truloger-homepage.png"
-      alt="Truloger Official Website Homepage"
-      width="100%"
-    />
-  </a>
+### Key Highlights
 
-  <h3>✦ TRULOGER ✦</h3>
-  <p><b>Successfully Delivered | Happy Client Project ❤️</b></p>
+- Premium Black & Gold UI Design
+- Responsive Website Experience
+- Astrology, Tarot and Vastu Service Sections
+- Razorpay Payment Integration
+- Promotional Coupon Functionality
+- Client Requirements and Design Updates
 
-  <a href="https://gregarious-tanuki-a3c6f3.netlify.app/">
-    <img src="https://img.shields.io/badge/VISIT_LIVE_WEBSITE-E6BD45?style=for-the-badge&logo=googlechrome&logoColor=black" />
-  </a>
+**Project Status:** Successfully Delivered
 
-</div>
-
-**Key Highlights:**
-- Premium Black & Gold UI design.
-- Responsive website experience.
-- Astrology, Tarot and Vastu service sections.
-- Razorpay payment integration.
-- Promotional coupon functionality.
-- Client requirements and design updates.
-
-**Project Status:** Successfully Delivered  
 **Client Status:** Happy Client ❤️
+
+---
+
 
 <p align="center">
   <a href="https://gregarious-tanuki-a3c6f3.netlify.app">
