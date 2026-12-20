@@ -13,7 +13,9 @@
 
 Developed a premium website for Truloger, offering Astrology, Tarot and Vastu consultation services.
 
-\<div align="center">   \<a href="[https://gregarious-tanuki-a3c6f3.netlify.app/](https://gregarious-tanuki-a3c6f3.netlify.app/)" target="\_blank">     \<img src="[https://github.com/Swami-24/Swami-24/raw/main/assets/truloger-homepage.png](https://github.com/Swami-24/Swami-24/raw/main/assets/truloger-homepage.png)" width="100%" alt="Truloger Website Screenshot">   \</a>   \<br>   \<a href="[https://gregarious-tanuki-a3c6f3.netlify.app/](https://gregarious-tanuki-a3c6f3.netlify.app/)">     \<img src="[https://img.shields.io/badge/VISIT_LIVE_WEBSITE-TRULOGER-C9A227?style=for-the-badge](https://img.shields.io/badge/VISIT_LIVE_WEBSITE-TRULOGER-C9A227?style=for-the-badge)" alt="Visit Live Website">   \</a> \</div>
+[![Truloger Website Screenshot](https://github.com/Swami-24/Swami-24/raw/main/assets/truloger-homepage.png)](https://gregarious-tanuki-a3c6f3.netlify.app/)
+
+[![Visit Live Website](https://img.shields.io/badge/VISIT_LIVE_WEBSITE-TRULOGER-C9A227?style=for-the-badge)](https://gregarious-tanuki-a3c6f3.netlify.app/)
 
 ### Key Highlights
 
@@ -30,14 +32,6 @@ Developed a premium website for Truloger, offering Astrology, Tarot and Vastu co
 
 ---
 
-
-<p align="center">
-  <a href="https://gregarious-tanuki-a3c6f3.netlify.app">
-    <img src="https://img.shields.io/badge/🌐_VISIT_LIVE_WEBSITE-TRULOGER-C9A227?style=for-the-badge" alt="Visit Truloger">
-  </a>
-</p>
-
----
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/umesh-ahire-a0b356364/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ahireumesh073@gmail.com) 
