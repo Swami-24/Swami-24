@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 <br>I'm Umesh Ahire, a B.E. Artificial Intelligence & Data Science student passionate about building AI-powered applications, machine learning solutions, and intelligent software systems.<br><br>**I'm currently working on:** KnowFlow AI – an AI-powered Knowledge & Agent Platform, and improving my PharmaMind AI project.<br><br>**I'm looking to collaborate on:** AI/ML projects, Generative AI applications, Agentic AI systems, RAG-based applications, and real-world software solutions.<br><br>**I'm looking for help with:** Building scalable AI applications, advanced RAG architectures, LLM optimization, and production-level AI deployment.<br><br>**I'm currently learning:** Advanced Machine Learning, Deep Learning, Generative AI, Large Language Models (LLMs), LangGraph, RAG, and AI Agents.<br><br>**Ask me about:** Python, Machine Learning, Data Analytics, Generative AI, LangChain, LangGraph, RAG, and AI-powered applications.<br><br>**Fun fact:** I love turning real-world problems into intelligent solutions using AI and technology!
 
 ---
