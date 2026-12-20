@@ -13,8 +13,6 @@
 
 Developed a premium website for Truloger, offering Astrology, Tarot and Vastu consultation services.
 
-[![Truloger Website Screenshot](https://github.com/Swami-24/Swami-24/raw/main/assets/truloger-homepage.png)](https://gregarious-tanuki-a3c6f3.netlify.app/)
-
 [![Visit Live Website](https://img.shields.io/badge/VISIT_LIVE_WEBSITE-TRULOGER-C9A227?style=for-the-badge)](https://gregarious-tanuki-a3c6f3.netlify.app/)
 
 ### Key Highlights
